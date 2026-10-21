@@ -55,4 +55,4 @@ If you want docs, setup guides, or custom Python tooling for your lab or team â€
 
 ---
 
-*Philadelphia, PA â€” Electronics Test Technician III @ L3Harris*
+
