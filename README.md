@@ -33,5 +33,6 @@ Everything runs on Linux. Everything is Python or bash.
 | [meta-prompt-engine](https://github.com/BleedingCodes/meta-prompt-engine) | Browser-based prompt engineering tool for building and refining AI prompts | [meta-prompt-engine-modification-guide.md](./meta-prompt-engine-modification-guide.md) |
 | [guided-build-framework](https://github.com/BleedingCodes/guided-build-framework) | Prompt framework for idea generation and execution-focused evaluation | [guided-build-framework-modification-guide.md](./guided-build-framework-modification-guide.md) |
 | [rd-idea-engine](https://github.com/BleedingCodes/rd-idea-engine) | R&D research and stress-test tool — three versions: browser (OpenAI), CLI (Anthropic), local (Ollama) | [rd-idea-engine-modification-guide.md](./rd-idea-engine-modification-guide.md) |
+| [portable-console-cell](https://github.com/BleedingCodes/portable-console-cell) | Self-contained, daemonless QEMU/KVM console VM wrapper with VirtioFS file sharing for running untrusted CLI tools in isolation. | [portable-console-cell-modification-guide.md](./portable-console-cell-modification-guide.md) |
 
 ---
