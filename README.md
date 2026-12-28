@@ -45,14 +45,9 @@ Everything runs on Linux. Everything is Python.
 ## Modification Guides
 
 Full architecture and extension guides for every repo above:
-[github.com/MR-MainbyteLabs/bleedingcodes-modification-guides](https://github.com/MR-MainbyteLabs/bleedingcodes-modification-guides)
+[github.com/BleedingCodes/bleedingcodes-modification-guides](https://github.com/BleedingCodes/bleedingcodes-modification-guides)
 
 ---
 
-## The Tools Side
-
-If you want docs, setup guides, or custom Python tooling for your lab or team — that's at [MainbyteLabs](https://github.com/MR-MainbyteLabs).
-
----
 
 
