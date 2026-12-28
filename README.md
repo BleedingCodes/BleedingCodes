@@ -11,12 +11,6 @@ Everything runs on Linux. Everything is Python or bash.
 ![Linux](https://img.shields.io/badge/Platform-Linux-lightgrey?logo=linux&logoColor=white)
 ![Bash](https://img.shields.io/badge/Shell-Bash-blue)
 ![MIT](https://img.shields.io/badge/License-MIT-brightgreen)
-![pygame](https://img.shields.io/badge/GUI-pygame-orange)
-![PyQt5](https://img.shields.io/badge/GUI-PyQt5-green)
-![OpenCV](https://img.shields.io/badge/CV-OpenCV-red)
-![SSH](https://img.shields.io/badge/Transport-SSH%20%2F%20SFTP-yellow)
-![SQLite](https://img.shields.io/badge/Storage-SQLite-blue)
-![numpy](https://img.shields.io/badge/Math-NumPy-blue)
  
 ---
 
