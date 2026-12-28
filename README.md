@@ -1,6 +1,6 @@
 # Hi, Welcome and Thank you for stopping by!
 
-I'm an electronics technician who experiments with Python, bash and AI on linux to build tools that i think are actually useful.
+I'm an electronics technician who experiments with Python, bash, and AI on linux to build tools that i think are actually useful.
 Most of what's here started because I wanted it at one point or another.
 Some of it was just me exploring with AI towards Python or bash on linux.
 
