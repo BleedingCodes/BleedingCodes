@@ -1,10 +1,10 @@
 # Hey, I'm Michael
 
-I'm an electronics technician who experiments with Python and AI to build tools that are actually useful.
-Most of what's here started because I needed it at one point or another.
-Some of it is just me exploring AI and Python because I like knowing how things work under the hood.
+I'm an electronics technician who experiments with Python, bash and AI on linux to build tools that i think are actually useful.
+Most of what's here started because I wanted it at one point or another.
+Some of it was just me exploring AI and Python or bash on linux.
 
-Everything runs on Linux. Everything is Python.
+Everything runs on Linux. Everything is Python or bash.
 ---
  
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
@@ -40,13 +40,3 @@ Everything runs on Linux. Everything is Python.
 | [rd-idea-engine](https://github.com/BleedingCodes/rd-idea-engine) | R&D research and stress-test tool — three versions: browser (OpenAI), CLI (Anthropic), local (Ollama) | [rd-idea-engine-modification-guide.md](./rd-idea-engine-modification-guide.md) |
 
 ---
-
-## Modification Guides
-
-Full architecture and extension guides for every repo above:
-[github.com/BleedingCodes/bleedingcodes-modification-guides](https://github.com/BleedingCodes/bleedingcodes-modification-guides)
-
----
-
-
-
