@@ -21,7 +21,7 @@ Everything runs on Linux. Everything is Python.
 
 ## What's Here
 
-| Repo | What it does |
+| Repo | What it does | Mod Guide |
 |---|---|---|
 | [Biblesearch](https://github.com/BleedingCodes/biblesearch) | Bible Reference look-up tool — WEB version of the bible find a specific verse, chapter or  book. | No Guide Created | [microcam-benchscope](https://github.com/BleedingCodes/microcam-benchscope) | PCB inspection workstation — HDMI microscope, OCR, measurements, focus stacking, HDR | [microcam-benchscope-modification-guide.md](./microcam-benchscope-modification-guide.md) |
 | [sftp-ultra](https://github.com/BleedingCodes/sftp-ultra) | SFTP engine built for production — concurrent workers, SHA-256 verification, SQLite journal | [sftp-ultra-modification-guide.md](./sftp-ultra-modification-guide.md) |
