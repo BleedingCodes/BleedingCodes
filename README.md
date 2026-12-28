@@ -23,7 +23,7 @@ Each guide covers the actual class names, function names, and data structures fr
 where to make each class of change, what not to touch, and working code examples for common modifications.
 
 ---
-> *Note Each mod doc was AI generated to make the corresponding repo modifiable by whoever desires to do so.*
+> *Note: Each mod doc was AI generated to make the corresponding repo modifiable by whoever desires to do so.*
 ---
 ## What's Here
 
