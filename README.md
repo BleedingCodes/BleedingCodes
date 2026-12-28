@@ -9,7 +9,7 @@ Everything runs on Linux. Everything is Python or bash.
  
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![Linux](https://img.shields.io/badge/Platform-Linux-lightgrey?logo=linux&logoColor=white)
-![Bash](https://shields.io/bagde/Bash-blue)
+![Bash](https://img.shields.io/badge/Bash-blue)
 ![MIT](https://img.shields.io/badge/License-MIT-brightgreen)
 ![pygame](https://img.shields.io/badge/GUI-pygame-orange)
 ![PyQt5](https://img.shields.io/badge/GUI-PyQt5-green)
