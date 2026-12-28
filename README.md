@@ -21,8 +21,9 @@ Architecture, extension points, and safe modification patterns for every tool in
 
 Each guide covers the actual class names, function names, and data structures from the source —
 where to make each class of change, what not to touch, and working code examples for common modifications.
-Each mod doc was AI generated to make the corresponding repo modifiable by whom every desired to do so. 
 
+---
+## Each mod doc was AI generated to make the corresponding repo modifiable by whom every desired to do so. 
 ---
 ## What's Here
 
